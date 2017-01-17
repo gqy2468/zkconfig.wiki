@@ -33,11 +33,13 @@
 如果要同步的模板目录/opt/template不存在，请创建 
 
 `sudo mkdir /opt/template`
+
 `sudo chmod 0777 /opt/template -R`
 
  配置好后，运行如下命令 即可启动zkconfig 
 
 `cd /usr/local/zkconfig`
+
 `sudo nohup java -Dapp.instance.config=/usr/local/zkconfig/properties/ -jar zkconfig-jar-with-dependencies.jar &`
 
 若java环境未生效则运行命令
