@@ -11,18 +11,22 @@
 在/usr/local/zkconfig/properties目录（不存在则创建）下新建文件zkconfig.properties，具体内容参考如下：
 
 `#A comma separated.eg:127.0.0.1:2181,127.0.0.1:2182,127.0.0.1:2183`
+
 `hosts=127.0.0.1:2181`
 
 `sessionTimeout=5000`
 
 `#Your app name.`
+
 `app_name=zkconfig`
 
 `#The conf file paths of your application.A comma separated.eg:/data/config/v-cs,/data/config/v-crm`
 `#default value ${app.instance.config}`
+
 `app_config_paths=/opt/template`
 
 `#Directory monitoring frequency`
+
 `dir_watch_period=3000 `
 
 如果要同步的模板目录/opt/template不存在，请创建 
