@@ -21,6 +21,7 @@
 `app_name=zkconfig`
 
 `#The conf file paths of your application.A comma separated.eg:/data/config/v-cs,/data/config/v-crm`
+
 `#default value ${app.instance.config}`
 
 `app_config_paths=/opt/template`
