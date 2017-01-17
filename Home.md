@@ -2,7 +2,7 @@
 
 推荐安装环境：jdk1.7（若已存在java环境请忽略）
 
-安装代码包：zkconfig-jar-with-dependencies.jar
+安装代码包：zkconfig-jar-with-dependencies.jar（已打包好放在bin目录下）
 
 直接将zkconfig-jar-with-dependencies.jar放入/usr/local/zkconfig/目录（不存在则创建）下即可
 
